@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+dj-database-url
+psycopg2-binary
+stripe
+boto3
+python-dotenv
+django-cors-headers
+gunicorn
